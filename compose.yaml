@@ -1,0 +1,9 @@
+services:
+  mycontainer:
+    build: .
+    image: "ghcr.io/rube-de/rofl-client-test:latest"
+    platform: linux/amd64
+    volumes:
+      - /run/rofl-appd.sock:/run/rofl-appd.sock # appd REST API.
+    restart: on-failure
+

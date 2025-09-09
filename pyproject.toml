@@ -1,0 +1,8 @@
+[project]
+name = "rofl-client-app"
+version = "0.1.0"
+description = "Simple Python app using oasis-rofl-client-py-rube"
+requires-python = ">=3.11"
+dependencies = [
+    "oasis-rofl-client-py-rube>=0.0.3",
+]
